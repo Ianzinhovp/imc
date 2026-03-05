@@ -1,0 +1,29 @@
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-container label {
+  font-size: 14px;
+  color: #cbd5f5;
+}
+
+.form-container input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #020617;
+  color: white;
+  font-size: 14px;
+}
+
+.form-container input:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+.buttons-container {
+  display: flex;
+  gap: 10px;
+}

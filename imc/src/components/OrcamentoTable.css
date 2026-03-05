@@ -1,0 +1,41 @@
+.result-container {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.result-container h2 {
+  color: #22c55e;
+  margin-bottom: 10px;
+}
+
+.result-container p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.result-container span {
+  font-weight: bold;
+  color: #facc15;
+}
+
+.table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.table th {
+  background: #1e293b;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.table td {
+  padding: 8px;
+  border-bottom: 1px solid #334155;
+  font-size: 13px;
+}
+
+.table tr:hover {
+  background: #1e293b;
+}
